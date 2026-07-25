@@ -1,0 +1,36 @@
+.setup { max-width: 680px; }
+
+.setup-steps { display: flex; flex-direction: column; gap: 16px; }
+
+.step-card {
+  display: flex; gap: 20px; align-items: flex-start;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; padding: 24px;
+}
+
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--gold-dim); border: 1px solid var(--gold);
+  color: var(--gold); font-family: var(--font-display); font-size: 20px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+
+.step-body { flex: 1; }
+
+.step-title {
+  font-family: var(--font-display); font-size: 16px;
+  letter-spacing: 2px; color: var(--gold); margin-bottom: 8px;
+}
+
+.step-desc { color: var(--text2); font-size: 13px; margin-bottom: 14px; line-height: 1.6; }
+
+.env-list { display: flex; flex-direction: column; gap: 8px; }
+
+.env-item {
+  display: flex; gap: 12px; align-items: center;
+  padding: 10px 14px; background: var(--bg3);
+  border-radius: 8px; border: 1px solid var(--border); flex-wrap: wrap;
+}
+
+.env-key { font-family: var(--font-mono); font-size: 12px; color: var(--gold); white-space: nowrap; }
+.env-val { font-size: 12px; color: var(--text3); }
