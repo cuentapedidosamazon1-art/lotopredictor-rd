@@ -68,7 +68,7 @@ exports.handler = async (event, context) => {
       // Llamar a predecir automáticamente para generar nueva predicción
       let nuevaPrediccion = null;
       try {
-        const baseUrl = process.env.URL || 'http://localhost:8888';
+        const baseUrl = process.env.SITE_URL || 'http://localhost:8888';
         const predRes = await fetch(`${baseUrl}/.netlify/functions/predecir`, { method: 'POST' });
         if (predRes.ok) nuevaPrediccion = await predRes.json();
       } catch (e) { /* no bloquear si falla */ }
